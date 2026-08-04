@@ -179,6 +179,12 @@ The dataset contains information about:
 - Cloud Deployment
 - Authentication System
 
+
+## deployment link :
+
+https://smart-retail-analytics-g9yw2nksr8azkbvwth22la.streamlit.app/
+
+
 ---
 
 ## 👩‍💻 Author
